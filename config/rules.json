@@ -1,0 +1,73 @@
+{
+  "welcomeTitle": "👋 WELCOME TO THE KIWI SERVER! ☘️",
+  "welcomeDescription": "Hey {user}, welcome to **{server}**! We're glad to have you here. Please take a moment to read the rules below before you get started.",
+  "rulesTitle": "📒 Server Rules",
+  "rulesIntro": "Please make sure every member follows these rules. Following the rules keeps the server safe, friendly, and enjoyable for everyone. Ignoring the rules may result in warnings, timeouts, kicks, or a permanent ban.",
+  "sections": [
+    {
+      "heading": "🤝 1. Respect Everyone",
+      "lines": [
+        "Speak to everyone with respect. Toxic behavior, bullying, harassment, hate speech, racism, or unnecessary fights are strictly not allowed."
+      ]
+    },
+    {
+      "heading": "💬 2. Stay On Topic",
+      "lines": [
+        "Use the correct channels for gaming discussions and other topics. Avoid spamming off-topic chats — keep conversations in the right channel."
+      ]
+    },
+    {
+      "heading": "🚫 3. No Spam or Advertising",
+      "lines": [
+        "Spam messages, repeated texts, excessive pings, advertisements, self-promotion, scam messages, or fake giveaways are strictly prohibited."
+      ]
+    },
+    {
+      "heading": "🔗 4. No Links Without Permission",
+      "lines": [
+        "Discord invites, server links, websites, YouTube promotions, or any external links may not be shared without staff permission."
+      ]
+    },
+    {
+      "heading": "📩 5. Respect Privacy",
+      "lines": [
+        "Do not ask for DMs, voice calls, video calls, or personal information without a member's permission."
+      ]
+    },
+    {
+      "heading": "🔞 6. Keep It Family Friendly",
+      "lines": [
+        "NSFW, 18+ content, offensive media, gore, inappropriate usernames, or profile pictures are strictly prohibited."
+      ]
+    },
+    {
+      "heading": "🎤 7. Voice Channel Etiquette",
+      "lines": [
+        "Avoid mic spam, loud music, unnecessary background noise, screaming, trolling, or disturbing others in voice channels."
+      ]
+    },
+    {
+      "heading": "👮 8. Respect Staff",
+      "lines": [
+        "Admins and Moderators work to keep the server safe. Please follow their instructions. If you have a doubt, contact an Administrator or Moderator."
+      ]
+    },
+    {
+      "heading": "🚨 9. Punishments",
+      "lines": [
+        "Depending on the rule broken: ⚠️ Warning → 🔇 Timeout → 🚫 Kick → 🔨 Permanent Ban.",
+        "Serious violations may result in a direct ban."
+      ]
+    }
+  ],
+  "remember": {
+    "heading": "🌿 Remember",
+    "lines": [
+      "Respect everyone.",
+      "If you have any doubts, ask a Moderator or Administrator.",
+      "If someone is disturbing you or breaking the rules, report them to a Moderator or Administrator.",
+      "By remaining in this server, you agree to follow all server rules."
+    ]
+  },
+  "footer": "By staying in this server, you agree to follow all the above rules."
+}

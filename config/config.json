@@ -1,0 +1,44 @@
+{
+  "branding": {
+    "name": "Kiwi Pro",
+    "colorPrimary": "#57F287",
+    "colorSuccess": "#57F287",
+    "colorWarning": "#FEE75C",
+    "colorError": "#ED4245",
+    "colorInfo": "#5865F2",
+    "footerText": "Kiwi Pro • Server Protection",
+    "thumbnail": "https://em-content.zobj.net/source/microsoft-teams/363/kiwi-fruit_1f95d.png"
+  },
+  "defaultGuildSettings": {
+    "welcomeChannelId": null,
+    "goodbyeChannelId": null,
+    "logChannelId": null,
+    "verificationChannelId": null,
+    "autoRoleId": null,
+    "ignoredRoleIds": [],
+    "ignoredChannelIds": [],
+    "badWords": ["nigger", "faggot", "rape", "cp"],
+    "autoMod": {
+      "enabled": true,
+      "antiSpam": { "enabled": true, "maxMessages": 5, "intervalMs": 6000, "action": "timeout", "durationMs": 300000 },
+      "antiLink": { "enabled": true, "action": "delete" },
+      "antiInvite": { "enabled": true, "action": "delete" },
+      "antiMentionSpam": { "enabled": true, "maxMentions": 5, "action": "timeout", "durationMs": 300000 },
+      "antiCaps": { "enabled": true, "minLength": 10, "percentThreshold": 70, "action": "delete" },
+      "antiEmojiSpam": { "enabled": true, "maxEmojis": 10, "action": "delete" },
+      "antiRepeatedMessage": { "enabled": true, "maxRepeats": 3, "action": "warn" },
+      "scamLinkFilter": { "enabled": true, "action": "ban" }
+    },
+    "security": {
+      "antiRaid": { "enabled": false, "joinThreshold": 10, "intervalMs": 10000, "action": "lockdown" },
+      "minAccountAgeDays": 3,
+      "verificationEnabled": false
+    },
+    "welcome": {
+      "enabled": true,
+      "sendImageCard": true,
+      "sendRulesEmbed": true
+    },
+    "moderatorRoleIds": []
+  }
+}
